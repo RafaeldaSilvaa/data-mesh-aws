@@ -19,6 +19,10 @@ resource "aws_s3_bucket_lifecycle_configuration" "this" {
     id     = "delete-all-versions-on-destroy"
     status = "Enabled"
 
+    filter {
+      prefix = ""
+    }
+
     noncurrent_version_expiration {
       noncurrent_days = 1
     }
@@ -28,6 +32,7 @@ resource "aws_s3_bucket_lifecycle_configuration" "this" {
     }
   }
 }
+
 
 
 resource "aws_s3_bucket_server_side_encryption_configuration" "this" {
