@@ -1,0 +1,44 @@
+# Terraform
+# Ignora arquivos de estado e backups, que contêm dados sensíveis e gerenciam a infraestrutura.
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+
+# Terraform Cloud
+.tfrc.json
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# Arquivos de IDEs e editores
+.idea/
+.vscode/
+.vs/
+*.sublime-project
+*.sublime-workspace
+
+# Binários e executáveis
+*.exe
+*.dll
+*.so
+*.o
+*.out
+*.bin
+
+# Arquivos de ambiente e segredos
+.env
+.env.*
+.credentials
+*.pem
+
+# Python
+# Gerados por ambientes virtuais e compilação
+__pycache__/
+venv/
+.venv/
+.ipynb_checkpoints
+*.egg-info/
