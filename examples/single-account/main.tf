@@ -5,6 +5,7 @@ module "data_mesh" {
   producer_account_ids = [var.account_id]
   consumer_account_ids = [var.account_id]
   data_domains         = var.data_domains
+  app_name             = var.app_name
   environment          = var.environment
   tags                 = var.tags
 }

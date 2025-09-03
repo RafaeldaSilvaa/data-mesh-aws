@@ -32,3 +32,18 @@ output "glue_database_names" {
 #   description = "Names of Firehose delivery streams"
 #   value       = { for k, v in module.firehose : k => v.firehose_name }
 # }
+
+output "ingestion_api_invoke_url" {
+  description = "URL de invocação para a API de Ingestão."
+  value       = module.secure_ingestion_api.invoke_url
+}
+
+output "user_management_api_invoke_url" {
+  description = "URL de invocação para a API de Gerenciamento de Usuários."
+  value       = module.user_management_api.invoke_url
+}
+
+output "cognito_user_pool_id" {
+  description = "ID do Cognito User Pool compartilhado."
+  value       = module.cognito.user_pool_id
+}

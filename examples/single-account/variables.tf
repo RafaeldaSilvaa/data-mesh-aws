@@ -20,6 +20,12 @@ variable "environment" {
   default     = "dev"
 }
 
+variable "app_name" {
+  description = "Application name"
+  type        = string
+  default     = "data-mesh"
+}
+
 variable "tags" {
   description = "Resource tags"
   type        = map(string)
